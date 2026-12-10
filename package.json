@@ -1,0 +1,28 @@
+{
+  "name": "advent_of_code_2026",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev":"pnpm run --parallel \"/^dev:.*/\" ",
+    "dev:start":"node --watch-path=./dist --watch-preserve-output ./dist/index.js",
+    "dev:build":"tsc --watch --preserveWatchOutput",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.28.0",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
