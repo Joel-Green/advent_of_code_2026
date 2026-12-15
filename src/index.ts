@@ -1,2 +1,2 @@
-import main from "./day1/problem2.js";
+import main from "./day2/problem2.js";
 main();
