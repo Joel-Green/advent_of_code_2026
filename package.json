@@ -2,16 +2,29 @@
   "name": "advent_of_code_2026",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev":"pnpm run --parallel \"/^dev:.*/\" ",
-    "dev:start":"node --watch-path=./dist --watch-preserve-output ./dist/index.js",
-    "dev:build":"tsc --watch --preserveWatchOutput",
-    "build": "tsc"
+    "dev": "pnpm run --parallel \"/^dev:.*/\" ",
+    "dev:start": "node --watch-path=./dist --watch-preserve-output ./dist/index.js",
+    "dev:build": "tsc --watch --preserveWatchOutput",
+    "bun:dev": "bun --watch ./src/index.ts",
+    "bun:start": "bun ./src/index.ts",
+    "build": "tsc",
+    "lint": "oxlint src",
+    "lint:fix": "oxlint --fix src",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.0.2"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -19,10 +32,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.28.0",
-  "type": "module",
-  "devDependencies": {
-    "@types/node": "^26.6.11",
-    "typescript": "^7.0.2"
-  }
+  "packageManager": "pnpm@12.28.0"
 }
